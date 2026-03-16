@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini E-commerce</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+<div id="toast-container"></div>
+<header>
+
+<h1 class="logo">E-commerce</h1>
+
+<div class="cart-icon" onclick="toggleCart()">
+<i class="fa-solid fa-cart-arrow-down"></i> (<span id="cartCount">0</span>)
+</div>
+
+</header>
+
+
+<section class="products">
+
+<h2>Products</h2>
+
+<div id="productContainer" class="product-container">
+
+<!-- JS will generate products here -->
+
+</div>
+
+</section>
+
+
+<aside class="cart hidden">
+
+<h2>Your Cart</h2>
+
+<ul id="cartItems">
+
+<!-- Cart items here -->
+
+</ul>
+
+<div class="total">
+
+Total: <span id="totalPrice">0</span> Tk
+
+</div>
+
+</aside>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
